@@ -2,8 +2,8 @@ window.LEO_CIGAR_DATA = {
   meta: {
     title: "Leo Cigar Library",
     subtitle: "THE CIGAR ARCHIVE · 私人收藏 / 2026",
-    verifiedAt: "2026-11-19",
-    confirmedVarieties: 55,
+    verifiedAt: "2026-11-26",
+    confirmedVarieties: 62,
     notes: "历史购买量不等于现存余量；当前余量未逐支盘点的款式统一标记为“待盘点”。"
   },
   preferences: {
@@ -13,8 +13,9 @@ window.LEO_CIGAR_DATA = {
     profile: "偏淡至中等，喜欢奶油、木质、雪松、甜感；补充偏好雪松更多、甜感更多、蜂蜜感、轻花香。"
   },
   inventorySummary: [
-    {label:"确认收藏款式", value:"55 款", note:"2026-11-19 更新；新增8个具体型号条目（原赠送 New Wave 尺寸待确认，暂分开）"},
-    {label:"本批 SP 入库", value:"5 单 / 9 SKU / 33 支", note:"2026-11-19 登记；常规13支，小雪茄20支；不是实时余量"},
+    {label:"本批入库", value:"3 单 / 8 SKU / 8 支", note:"2026-11-26；SP两单5支，另实物照片一单3支；历史入库，不是实时余量"},
+    {label:"确认收藏款式", value:"62 款", note:"2026-11-26 更新；本批8支、7个新型号，Brevas Royal Maduro 合并旧条目"},
+    {label:"上批 SP 入库", value:"5 单 / 9 SKU / 33 支", note:"2026-11-19 登记；常规13支，小雪茄20支；不是实时余量"},
     {label:"Smokingpipes 历史", value:"16 单 / 25 SKU / 69 支", note:"2026-08-25 重新逐单核算"},
     {label:"意大利 Toscano/Toscanello", value:"14 盒", note:"榛子4、烈酒4、红原2、原味2、调甜2"},
     {label:"Drew Estate Sun Blessed", value:"10 支", note:"1盒10支，已纠正此前 CAO Solfyre 误识别"},
@@ -54,13 +55,14 @@ window.LEO_CIGAR_DATA = {
     {date:"2026-09-12", title:"舅舅赠送新增", detail:"旧站 v3 已并入赠送系列并以市场估值显示；BHK 56 按用户确认“真品”记录。"},
     {date:"2026-09-16", title:"旧站 v3 核对", detail:"47款确认收藏；商品图优先SP/70；待核型号独立标注。"},
     {date:"2026-09-22", title:"SP 到货入库", detail:"Joya de Nicaragua Joya Black Cigarillos 10 Pack ×1盒（10支）确认实物到货；订单 No. 3934946，2026-09-02 发货。"},
-    {date:"2026-11-19", title:"SP 五单到货登记", detail:"SP-2026-11-19-5orders；10-09：Gurkha 三款各1支；10-20：AF Brevas Royal Maduro、Fratello Camo Sweet Toro、Casa Carrillo New Wave Connecticut Stellas 各1支；11-02：AF Brevas Royal Maduro、Curivari Favoritos 54 Connecticut、56 Maduro 各1支；11-05 A：AF Brevas Royal Maduro ×4；11-05 B：Punch Miniatures 20 Pack ×1盒。合计33支，实际到货日及购买费用待补录。"}
+    {date:"2026-11-19", title:"SP 五单到货登记", detail:"SP-2026-11-19-5orders；10-09：Gurkha 三款各1支；10-20：AF Brevas Royal Maduro、Fratello Camo Sweet Toro、Casa Carrillo New Wave Connecticut Stellas 各1支；11-02：AF Brevas Royal Maduro、Curivari Favoritos 54 Connecticut、56 Maduro 各1支；11-05 A：AF Brevas Royal Maduro ×4；11-05 B：Punch Miniatures 20 Pack ×1盒。合计33支，实际到货日及购买费用待补录。"},
+    {"date":"2026-11-26","title":"三单到货入库","detail":"SP-2026-11-26-3orders；实物照片一单（渠道、订单号及购买日期待确认）：Saint Luis Rey Tabacales Rothchilde、Alec Bradley Coyol Gordo、Caribbean Classic Robusto 各1支；SP #4147986（2026-11-09）：Arturo Fuente Hemingway Best Seller、Fratello Camo Rosso Toro 各1支；SP #4150822（2026-11-09）：Arturo Fuente Curly Head Deluxe Maduro、Brevas Royal Maduro、Rocky Patel Catch 22 Toro 各1支。共8支，7个新增型号，价格及运费待补录；以2026-11-26为登记到货日。"}
   ],
   cigars: [
     {id:1,brand:"Macanudo",name:"Court Café",origin:"多米尼加",flavors:["奶油","坚果","木质","甜感"],strength:"轻柔",price:"$5.86 / 支",stock:"待盘点"},
     {id:2,brand:"Foundation",name:"Charter Oak Connecticut Petite Corona",origin:"尼加拉瓜",flavors:["奶油","木质","香料"],strength:"中等",price:"$7.98 / 支",stock:"待盘点"},
     {id:3,brand:"Perdomo",name:"10th Anniversary Champagne Robusto",origin:"尼加拉瓜",flavors:["奶油","雪松","甜感","木质"],strength:"轻中等",price:"$11.77 / 支",stock:"待盘点"},
-    {id:4,brand:"Arturo Fuente",name:"Brevas Royal Maduro",origin:"多米尼加",flavors:["木质","香料","可可","咖啡"],strength:"中等",price:"$4.55 / 支",stock:"待盘点",knownQty:"本批新增6支（不含此前历史购买）",source:"Smokingpipes",note:"2026-11-19 批次入库；SKU 007-041-0101；10-20 ×1、11-02 ×1、11-05 ×4；历史数量保留，本批价格及实际到货日期待补录。"},
+    {id:4,brand:"Arturo Fuente",name:"Brevas Royal Maduro",origin:"多米尼加",flavors:["木质","香料","可可","咖啡"],strength:"中等",price:"$4.55 / 支",stock:"待盘点",knownQty:"11-19批新增6支；11-26批新增1支（共7支，不含更早历史购买）",source:"Smokingpipes",note:"2026-11-19 批次入库；SKU 007-041-0101；10-20 ×1、11-02 ×1、11-05 ×4；历史数量保留，11-19批价格及实际到货日期待补录。2026-11-26 再新增1支；SP #4150822，购买日2026-11-09，登记到货日2026-11-26；该支价格及运费待补录。"},
     {id:5,brand:"Fireball",name:"Corona",origin:"多米尼加",flavors:["香料","甜感","木质"],strength:"中等",price:"$6.64 / 支",stock:"待盘点",purchaseDate:"2026-08-01"},
     {id:6,brand:"Brick House",name:"Double Connecticut Robusto",origin:"尼加拉瓜",flavors:["雪松","奶油","甜感","香料"],strength:"轻中等",price:"$10.00 / 支",stock:"待盘点",purchaseDate:"2026-08-01"},
     {id:7,brand:"Zino",name:"Nicaragua Mini Cigarillos",origin:"多米尼加",flavors:["香料","木质","甜感"],strength:"中等",price:"$0.75 / 支",stock:"待盘点"},
@@ -111,7 +113,14 @@ window.LEO_CIGAR_DATA = {
     {"id":52,"brand":"Gurkha","name":"Grand Age II Connecticut Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-10-09","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-028-0124；实际到货日期、价格待补录。"},
     {"id":53,"brand":"Gurkha","name":"Grand Age II Habano Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-10-09","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-028-0125；实际到货日期、价格待补录。"},
     {"id":54,"brand":"Curivari","name":"Buenaventura Favoritos 54 Connecticut","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-11-02","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-846-0074；实际到货日期、价格待补录。"},
-    {"id":55,"brand":"Curivari","name":"Buenaventura Favoritos 56 Maduro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-11-02","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-846-0077；实际到货日期、价格待补录。"}
+    {"id":55,"brand":"Curivari","name":"Buenaventura Favoritos 56 Maduro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-11-02","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-846-0077；实际到货日期、价格待补录。"},
+    {"id":56,"brand":"Saint Luis Rey","name":"Tabacales Rothchilde","origin":"多米尼加","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","arrivalDate":"2026-11-26","source":"实物照片（渠道待确认）","note":"2026-11-26 实物确认登记入库；UPC 196043017171；订单号、购买日、价格及渠道待补录。"},
+    {"id":57,"brand":"Alec Bradley","name":"Coyol Gordo","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","arrivalDate":"2026-11-26","source":"实物照片（渠道待确认）","note":"2026-11-26 实物确认登记入库；UPC 815337013278；订单号、购买日、价格及渠道待补录。"},
+    {"id":58,"brand":"Alec Bradley","name":"Caribbean Classic Robusto","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","arrivalDate":"2026-11-26","source":"实物照片（渠道待确认）","note":"2026-11-26 实物确认登记入库；UPC 815337011786；订单号、购买日、价格及渠道待补录。"},
+    {"id":59,"brand":"Arturo Fuente","name":"Hemingway Best Seller","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4147986；SKU 007-041-0082；价格及运费待补录。"},
+    {"id":60,"brand":"Fratello","name":"Camo Rosso Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4147986；SKU 007-794-0034；价格及运费待补录。"},
+    {"id":61,"brand":"Arturo Fuente","name":"Curly Head Deluxe Maduro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4150822；SKU 007-041-0004；价格及运费待补录。"},
+    {"id":62,"brand":"Rocky Patel","name":"Catch 22 Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4150822；SKU 007-036-0280；价格及运费待补录。"}
   ]
 };
 
