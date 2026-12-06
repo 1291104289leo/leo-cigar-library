@@ -2,8 +2,8 @@ window.LEO_CIGAR_DATA = {
   meta: {
     title: "Leo Cigar Library",
     subtitle: "THE CIGAR ARCHIVE · 私人收藏 / 2026",
-    verifiedAt: "2026-11-29",
-    confirmedVarieties: 63,
+    verifiedAt: "2026-12-06",
+    confirmedVarieties: 75,
     notes: "历史购买量不等于现存余量；当前余量未逐支盘点的款式统一标记为“待盘点”。"
   },
   preferences: {
@@ -13,9 +13,10 @@ window.LEO_CIGAR_DATA = {
     profile: "偏淡至中等，喜欢奶油、木质、雪松、甜感；补充偏好雪松更多、甜感更多、蜂蜜感、轻花香。"
   },
   inventorySummary: [
-    {label:"本批入库", value:"2 单 / 3 SKU / 3 支", note:"2026-11-29；另斗草4款共4 oz，分开统计；历史入库，不是实时余量"},
+    {label:"本批入库", value:"10 单 / 14 SKU / 66 支", note:"2026-12-06；照片1：4单31支；照片2：6单35支；另斗草1款1 oz，分开统计；历史入库，不是实时余量"},
+    {label:"前批（11-29）入库", value:"2 单 / 3 SKU / 3 支", note:"2026-11-29；另斗草4款共4 oz，分开统计；历史入库，不是实时余量"},
     {label:"前批入库", value:"3 单 / 8 SKU / 8 支", note:"2026-11-26；SP两单5支，另实物照片一单3支；历史入库，不是实时余量"},
-    {label:"确认收藏款式", value:"63 款", note:"2026-11-29 更新；本批3支、1个新型号，两款合并旧条目"},
+    {label:"确认收藏款式", value:"75 款", note:"2026-12-06 更新；新增12个型号，2款合并旧条目"},
     {label:"上批 SP 入库", value:"5 单 / 9 SKU / 33 支", note:"2026-11-19 登记；常规13支，小雪茄20支；不是实时余量"},
     {label:"Smokingpipes 历史", value:"16 单 / 25 SKU / 69 支", note:"2026-08-25 重新逐单核算"},
     {label:"意大利 Toscano/Toscanello", value:"14 盒", note:"榛子4、烈酒4、红原2、原味2、调甜2"},
@@ -58,7 +59,8 @@ window.LEO_CIGAR_DATA = {
     {date:"2026-09-22", title:"SP 到货入库", detail:"Joya de Nicaragua Joya Black Cigarillos 10 Pack ×1盒（10支）确认实物到货；订单 No. 3934946，2026-09-02 发货。"},
     {date:"2026-11-19", title:"SP 五单到货登记", detail:"SP-2026-11-19-5orders；10-09：Gurkha 三款各1支；10-20：AF Brevas Royal Maduro、Fratello Camo Sweet Toro、Casa Carrillo New Wave Connecticut Stellas 各1支；11-02：AF Brevas Royal Maduro、Curivari Favoritos 54 Connecticut、56 Maduro 各1支；11-05 A：AF Brevas Royal Maduro ×4；11-05 B：Punch Miniatures 20 Pack ×1盒。合计33支，实际到货日及购买费用待补录。"},
     {"date":"2026-11-26","title":"三单到货入库","detail":"SP-2026-11-26-3orders；实物照片一单（渠道、订单号及购买日期待确认）：Saint Luis Rey Tabacales Rothchilde、Alec Bradley Coyol Gordo、Caribbean Classic Robusto 各1支；SP #4147986（2026-11-09）：Arturo Fuente Hemingway Best Seller、Fratello Camo Rosso Toro 各1支；SP #4150822（2026-11-09）：Arturo Fuente Curly Head Deluxe Maduro、Brevas Royal Maduro、Rocky Patel Catch 22 Toro 各1支。共8支，7个新增型号，价格及运费待补录；以2026-11-26为登记到货日。"},
-    {"date":"2026-11-29","title":"SP 两单到货登记","detail":"购买日2026-11-16；SP #4180400：Arturo Fuente Brevas Royal Maduro ×1，斗草 Rivertown Tobacco Works Hazelnut Hollow、Lane Limited BL/WB、Cornell & Diehl Nutty Irishman 各1 oz；SP #4180119：Arturo Fuente Curly Head Deluxe Maduro、Rocky Patel Catch 22 Connecticut Toro 各1支，Lane Limited RLP-6 1 oz。雪茄3支（新增型号1款），斗草4 oz单独统计；价格及运费待补录；以2026-11-29为登记到货日。"}
+    {"date":"2026-11-29","title":"SP 两单到货登记","detail":"购买日2026-11-16；SP #4180400：Arturo Fuente Brevas Royal Maduro ×1，斗草 Rivertown Tobacco Works Hazelnut Hollow、Lane Limited BL/WB、Cornell & Diehl Nutty Irishman 各1 oz；SP #4180119：Arturo Fuente Curly Head Deluxe Maduro、Rocky Patel Catch 22 Connecticut Toro 各1支，Lane Limited RLP-6 1 oz。雪茄3支（新增型号1款），斗草4 oz单独统计；价格及运费待补录；以2026-11-29为登记到货日。"},
+    {"date":"2026-12-06","title":"SP 十单两批到货登记","detail":"SP-2026-12-06-10orders；照片1（4单）31支，另斗草 Three Sails 1 oz；照片2（6单）35支。共66支（常规14支、盒装小雪茄52支），14个雪茄SKU，12个新型号；订单日期11-18、11-20、11-21。SP #4203106 2026-11-21：Fratello Camo Sweet Toro ×1支、Montecristo Nicaragua Toro ×1支；SP #4202932 2026-11-21：Daughters & Ryan Three Sails ×1 oz、Montecristo Classic Series Mini (20 Pack) ×20支；SP #4198395 2026-11-20：Fratello Camo Sweet Toro ×1支、Romeo y Julieta Reserve Amores (6 Pack) ×6支；SP #4195713 2026-11-20：Romeo y Julieta Reserva Real Corona ×1支、Romeo y Julieta Reserva Real Toro ×1支；SP #419?215（折痕待核） 2026-11-20：Romeo y Julieta 1875 Bully ×1支、Romeo y Julieta Reserva Real Twisted Toro ×1支；SP #4195861 2026-11-20：Romeo y Julieta Reserva Real Corona ×1支、Romeo y Julieta Reserva Real Porto Real ×1支；SP #4187304 2026-11-18：Arturo Fuente Curly Head Deluxe Maduro ×1支、Fratello Camo Sweet Toro ×2支；SP #4195794 2026-11-20：Romeo y Julieta 1875 Churchill ×1支、Romeo y Julieta 1875 Cedro Deluxe #1 ×1支；SP #4195816 2026-11-20：Romeo y Julieta 1875 Mini White Original (20 Pack) ×20支；SP #4198309 2026-11-20：Montecristo Memories (6 Pack) ×6支。12-06为登记日，实际到货日期、价格、运费及税费待补录；历史入库不等于现存。"}
   ],
   cigars: [
     {id:1,brand:"Macanudo",name:"Court Café",origin:"多米尼加",flavors:["奶油","坚果","木质","甜感"],strength:"轻柔",price:"$5.86 / 支",stock:"待盘点"},
@@ -109,7 +111,7 @@ window.LEO_CIGAR_DATA = {
     {id:46,brand:"Toscano",name:"Originale · 大盒（暂定）",origin:"意大利",flavors:["木质","咖啡","香料"],strength:"浓郁",price:"$9.05 / 盒",stock:"2盒历史购买",knownQty:"2盒",note:"具体包装待核"},
     {id:47,brand:"Toscano",name:"自然甜感 · 大盒（系列待核）",origin:"意大利",flavors:["甜感","木质","香料","咖啡"],strength:"中等",price:"$9.05 / 盒",stock:"2盒历史购买",knownQty:"2盒",note:"旧站使用 Garibaldi 甜润风格参考图，不代表确认型号"},
     {"id":48,"brand":"Punch","name":"Miniatures (20 Pack)","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批20支 / 1盒","purchaseDate":"2026-11-05","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-023-0077；实际到货日期、价格待补录。"},
-    {"id":49,"brand":"Fratello","name":"Camo Sweet Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-10-20","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-794-0032；实际到货日期、价格待补录。"},
+    {"id":49,"brand":"Fratello","name":"Camo Sweet Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-19批1支；2026-12-06批4支（共5支历史入库）","purchaseDate":"2026-10-20","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-794-0032；实际到货日期、价格待补录。 2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-794-0032；SP #4203106（2026-11-21，照片批1）×1支；SP #4198395（2026-11-20，照片批1）×1支；SP #4187304（2026-11-18，照片批2）×2支；本批4支；价格、运费、税费待补录。","latestRegistrationDate":"2026-12-06","latestArrivalDate":"2026-12-06","arrivalBasis":"登记日","latestPurchaseDates":["2026-11-21","2026-11-20","2026-11-18"],"latestBatch":[{"sku":"007-794-0032","brand":"Fratello","name":"Camo Sweet Toro","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4203106","purchaseDate":"2026-11-21","batch":1,"registrationDate":"2026-12-06"},{"sku":"007-794-0032","brand":"Fratello","name":"Camo Sweet Toro","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4198395","purchaseDate":"2026-11-20","batch":1,"registrationDate":"2026-12-06"},{"sku":"007-794-0032","brand":"Fratello","name":"Camo Sweet Toro","packQty":2,"cigarQty":2,"type":"cigar","orderNo":"4187304","purchaseDate":"2026-11-18","batch":2,"registrationDate":"2026-12-06"}]},
     {"id":50,"brand":"Casa Carrillo","name":"New Wave Connecticut Stellas","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-10-20","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-465-0021；实际到货日期、价格待补录。旧赠送 New Wave Connecticut 尺寸待确认，暂不合并。"},
     {"id":51,"brand":"Gurkha","name":"Castle Hall Connecticut Robusto","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-10-09","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-028-0091；实际到货日期、价格待补录。"},
     {"id":52,"brand":"Gurkha","name":"Grand Age II Connecticut Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"本批1支","purchaseDate":"2026-10-09","source":"Smokingpipes","note":"2026-11-19 登记入库；SKU 007-028-0124；实际到货日期、价格待补录。"},
@@ -121,10 +123,317 @@ window.LEO_CIGAR_DATA = {
     {"id":58,"brand":"Alec Bradley","name":"Caribbean Classic Robusto","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","arrivalDate":"2026-11-26","source":"实物照片（渠道待确认）","note":"2026-11-26 实物确认登记入库；UPC 815337011786；订单号、购买日、价格及渠道待补录。"},
     {"id":59,"brand":"Arturo Fuente","name":"Hemingway Best Seller","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4147986；SKU 007-041-0082；价格及运费待补录。"},
     {"id":60,"brand":"Fratello","name":"Camo Rosso Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4147986；SKU 007-794-0034；价格及运费待补录。"},
-    {"id":61,"brand":"Arturo Fuente","name":"Curly Head Deluxe Maduro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支；2026-11-29批新增1支（共2支）","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4150822；SKU 007-041-0004；价格及运费待补录。 2026-11-29 再新增1支；SP #4180119；SKU 007-041-0004；购买日2026-11-16；登记到货日2026-11-29；价格及运费待补录。"},
+    {"id":61,"brand":"Arturo Fuente","name":"Curly Head Deluxe Maduro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批1支；2026-11-29批1支；2026-12-06批1支（共3支历史入库）","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4150822；SKU 007-041-0004；价格及运费待补录。 2026-11-29 再新增1支；SP #4180119；SKU 007-041-0004；购买日2026-11-16；登记到货日2026-11-29；价格及运费待补录。 2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-041-0004；SP #4187304（2026-11-18，照片批2）×1支；本批1支；价格、运费、税费待补录。","latestRegistrationDate":"2026-12-06","latestArrivalDate":"2026-12-06","arrivalBasis":"登记日","latestPurchaseDates":["2026-11-18"],"latestBatch":[{"sku":"007-041-0004","brand":"Arturo Fuente","name":"Curly Head Deluxe Maduro","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4187304","purchaseDate":"2026-11-18","batch":2,"registrationDate":"2026-12-06"}]},
     {"id":62,"brand":"Rocky Patel","name":"Catch 22 Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-26批新增1支","purchaseDate":"2026-11-09","arrivalDate":"2026-11-26","source":"Smokingpipes","note":"2026-11-26 登记入库；SP #4150822；SKU 007-036-0280；价格及运费待补录。"},
-    {"id":63,"brand":"Rocky Patel","name":"Catch 22 Connecticut Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-29批新增1支","purchaseDate":"2026-11-16","arrivalDate":"2026-11-29","source":"Smokingpipes","note":"2026-11-29 登记入库；SP #4180119；SKU 007-036-0282；与 Catch 22 Toro 区分；尺寸数值、图片、评分、价格及运费待核实。"}
-  ]
+    {"id":63,"brand":"Rocky Patel","name":"Catch 22 Connecticut Toro","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-11-29批新增1支","purchaseDate":"2026-11-16","arrivalDate":"2026-11-29","source":"Smokingpipes","note":"2026-11-29 登记入库；SP #4180119；SKU 007-036-0282；与 Catch 22 Toro 区分；尺寸数值、图片、评分、价格及运费待核实。"},
+    {"id":64,"brand":"Montecristo","name":"Nicaragua Toro","sku":"007-003-0110","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-21","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-003-0110","brand":"Montecristo","name":"Nicaragua Toro","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4203106","purchaseDate":"2026-11-21","batch":1,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-003-0110；SP #4203106（2026-11-21，照片批1）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":65,"brand":"Montecristo","name":"Classic Series Mini (20 Pack)","sku":"007-003-0099","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批20支 / 1盒","purchaseDate":"2026-11-21","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-003-0099","brand":"Montecristo","name":"Classic Series Mini (20 Pack)","packQty":1,"cigarQty":20,"type":"cigar","orderNo":"4202932","purchaseDate":"2026-11-21","batch":1,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-003-0099；SP #4202932（2026-11-21，照片批1）×20支；本批20支；价格、运费、税费待补录。"},
+    {"id":66,"brand":"Romeo y Julieta","name":"Reserve Amores (6 Pack)","sku":"007-005-0107","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批6支 / 1盒","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0107","brand":"Romeo y Julieta","name":"Reserve Amores (6 Pack)","packQty":1,"cigarQty":6,"type":"cigar","orderNo":"4198395","purchaseDate":"2026-11-20","batch":1,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0107；SP #4198395（2026-11-20，照片批1）×6支；本批6支；价格、运费、税费待补录。"},
+    {"id":67,"brand":"Romeo y Julieta","name":"Reserva Real Corona","sku":"007-005-0012","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批2支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0012","brand":"Romeo y Julieta","name":"Reserva Real Corona","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4195713","purchaseDate":"2026-11-20","batch":1,"registrationDate":"2026-12-06"},{"sku":"007-005-0012","brand":"Romeo y Julieta","name":"Reserva Real Corona","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4195861","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0012；SP #4195713（2026-11-20，照片批1）×1支；SP #4195861（2026-11-20，照片批2）×1支；本批2支；价格、运费、税费待补录。"},
+    {"id":68,"brand":"Romeo y Julieta","name":"Reserva Real Toro","sku":"007-005-0022","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0022","brand":"Romeo y Julieta","name":"Reserva Real Toro","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4195713","purchaseDate":"2026-11-20","batch":1,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0022；SP #4195713（2026-11-20，照片批1）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":69,"brand":"Romeo y Julieta","name":"1875 Bully","sku":"007-005-0048","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0048","brand":"Romeo y Julieta","name":"1875 Bully","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"419?215（折痕待核）","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0048；SP #419?215（折痕待核）（2026-11-20，照片批2）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":70,"brand":"Romeo y Julieta","name":"Reserva Real Twisted Toro","sku":"007-005-0114","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0114","brand":"Romeo y Julieta","name":"Reserva Real Twisted Toro","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"419?215（折痕待核）","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0114；SP #419?215（折痕待核）（2026-11-20，照片批2）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":71,"brand":"Romeo y Julieta","name":"Reserva Real Porto Real","sku":"007-005-0096","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0096","brand":"Romeo y Julieta","name":"Reserva Real Porto Real","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4195861","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0096；SP #4195861（2026-11-20，照片批2）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":72,"brand":"Romeo y Julieta","name":"1875 Churchill","sku":"007-005-0092","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0092","brand":"Romeo y Julieta","name":"1875 Churchill","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4195794","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0092；SP #4195794（2026-11-20，照片批2）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":73,"brand":"Romeo y Julieta","name":"1875 Cedro Deluxe #1","sku":"007-005-0108","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批1支","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0108","brand":"Romeo y Julieta","name":"1875 Cedro Deluxe #1","packQty":1,"cigarQty":1,"type":"cigar","orderNo":"4195794","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0108；SP #4195794（2026-11-20，照片批2）×1支；本批1支；价格、运费、税费待补录。"},
+    {"id":74,"brand":"Romeo y Julieta","name":"1875 Mini White Original (20 Pack)","sku":"007-005-0081","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批20支 / 1盒","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-005-0081","brand":"Romeo y Julieta","name":"1875 Mini White Original (20 Pack)","packQty":1,"cigarQty":20,"type":"cigar","orderNo":"4195816","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-005-0081；SP #4195816（2026-11-20，照片批2）×20支；本批20支；价格、运费、税费待补录。"},
+    {"id":75,"brand":"Montecristo","name":"Memories (6 Pack)","sku":"007-003-0098","origin":"待核实","flavors":["待核实"],"strength":"待核实","price":"待补录","stock":"待盘点","knownQty":"2026-12-06批6支 / 1盒","purchaseDate":"2026-11-20","arrivalDate":"2026-12-06","arrivalBasis":"登记日","latestRegistrationDate":"2026-12-06","source":"Smokingpipes","status":"商品图待核实","latestBatch":[{"sku":"007-003-0098","brand":"Montecristo","name":"Memories (6 Pack)","packQty":1,"cigarQty":6,"type":"cigar","orderNo":"4198309","purchaseDate":"2026-11-20","batch":2,"registrationDate":"2026-12-06"}],"note":"2026-12-06 登记入库（实际到货日未单独核实；养护按登记日计算）；SKU 007-003-0098；SP #4198309（2026-11-20，照片批2）×6支；本批6支；价格、运费、税费待补录。"}
+  ],
+  intakeOrders20261206: [
+  {
+    "orderNo": "4203106",
+    "purchaseDate": "2026-11-21",
+    "batch": 1,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-794-0032",
+        "brand": "Fratello",
+        "name": "Camo Sweet Toro",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-003-0110",
+        "brand": "Montecristo",
+        "name": "Nicaragua Toro",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4202932",
+    "purchaseDate": "2026-11-21",
+    "batch": 1,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "005-865-0013",
+        "brand": "Daughters & Ryan",
+        "name": "Three Sails",
+        "packQty": 1,
+        "cigarQty": 0,
+        "type": "pipe tobacco",
+        "weightOz": 1
+      },
+      {
+        "sku": "007-003-0099",
+        "brand": "Montecristo",
+        "name": "Classic Series Mini (20 Pack)",
+        "packQty": 1,
+        "cigarQty": 20,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4198395",
+    "purchaseDate": "2026-11-20",
+    "batch": 1,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-794-0032",
+        "brand": "Fratello",
+        "name": "Camo Sweet Toro",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-005-0107",
+        "brand": "Romeo y Julieta",
+        "name": "Reserve Amores (6 Pack)",
+        "packQty": 1,
+        "cigarQty": 6,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4195713",
+    "purchaseDate": "2026-11-20",
+    "batch": 1,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-005-0012",
+        "brand": "Romeo y Julieta",
+        "name": "Reserva Real Corona",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-005-0022",
+        "brand": "Romeo y Julieta",
+        "name": "Reserva Real Toro",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "419?215（折痕待核）",
+    "purchaseDate": "2026-11-20",
+    "batch": 2,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-005-0048",
+        "brand": "Romeo y Julieta",
+        "name": "1875 Bully",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-005-0114",
+        "brand": "Romeo y Julieta",
+        "name": "Reserva Real Twisted Toro",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4195861",
+    "purchaseDate": "2026-11-20",
+    "batch": 2,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-005-0012",
+        "brand": "Romeo y Julieta",
+        "name": "Reserva Real Corona",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-005-0096",
+        "brand": "Romeo y Julieta",
+        "name": "Reserva Real Porto Real",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4187304",
+    "purchaseDate": "2026-11-18",
+    "batch": 2,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-041-0004",
+        "brand": "Arturo Fuente",
+        "name": "Curly Head Deluxe Maduro",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-794-0032",
+        "brand": "Fratello",
+        "name": "Camo Sweet Toro",
+        "packQty": 2,
+        "cigarQty": 2,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4195794",
+    "purchaseDate": "2026-11-20",
+    "batch": 2,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-005-0092",
+        "brand": "Romeo y Julieta",
+        "name": "1875 Churchill",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      },
+      {
+        "sku": "007-005-0108",
+        "brand": "Romeo y Julieta",
+        "name": "1875 Cedro Deluxe #1",
+        "packQty": 1,
+        "cigarQty": 1,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4195816",
+    "purchaseDate": "2026-11-20",
+    "batch": 2,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-005-0081",
+        "brand": "Romeo y Julieta",
+        "name": "1875 Mini White Original (20 Pack)",
+        "packQty": 1,
+        "cigarQty": 20,
+        "type": "cigar"
+      }
+    ]
+  },
+  {
+    "orderNo": "4198309",
+    "purchaseDate": "2026-11-20",
+    "batch": 2,
+    "registrationDate": "2026-12-06",
+    "source": "Smokingpipes",
+    "items": [
+      {
+        "sku": "007-003-0098",
+        "brand": "Montecristo",
+        "name": "Memories (6 Pack)",
+        "packQty": 1,
+        "cigarQty": 6,
+        "type": "cigar"
+      }
+    ]
+  }
+],
+  pipeTobaccoIntake: [
+  {
+    "brand": "Rivertown Tobacco Works",
+    "name": "Hazelnut Hollow",
+    "weightOz": 1,
+    "purchaseDate": "2026-11-16",
+    "registrationDate": "2026-11-29",
+    "orderNo": "4180400",
+    "source": "Smokingpipes",
+    "stock": "待盘点",
+    "price": "待补录"
+  },
+  {
+    "brand": "Lane Limited",
+    "name": "BL/WB",
+    "weightOz": 1,
+    "purchaseDate": "2026-11-16",
+    "registrationDate": "2026-11-29",
+    "orderNo": "4180400",
+    "source": "Smokingpipes",
+    "stock": "待盘点",
+    "price": "待补录"
+  },
+  {
+    "brand": "Cornell & Diehl",
+    "name": "Nutty Irishman",
+    "weightOz": 1,
+    "purchaseDate": "2026-11-16",
+    "registrationDate": "2026-11-29",
+    "orderNo": "4180400",
+    "source": "Smokingpipes",
+    "stock": "待盘点",
+    "price": "待补录"
+  },
+  {
+    "brand": "Lane Limited",
+    "name": "RLP-6",
+    "weightOz": 1,
+    "purchaseDate": "2026-11-16",
+    "registrationDate": "2026-11-29",
+    "orderNo": "4180119",
+    "source": "Smokingpipes",
+    "stock": "待盘点",
+    "price": "待补录"
+  },
+  {
+    "brand": "Daughters & Ryan",
+    "name": "Three Sails",
+    "sku": "005-865-0013",
+    "weightOz": 1,
+    "purchaseDate": "2026-11-21",
+    "registrationDate": "2026-12-06",
+    "orderNo": "4202932",
+    "source": "Smokingpipes",
+    "stock": "待盘点",
+    "price": "待补录"
+  }
+]
 };
 
 // Product images restored from public retailer/brand listings. Series references are explicitly labeled.
