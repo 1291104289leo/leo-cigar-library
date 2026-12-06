@@ -81,7 +81,7 @@ dialog{width:min(760px,calc(100% - 24px));border:1px solid #684a32;border-radius
 </section>
 
 <section id="stats">
-  <div class="section-title"><div><h2>收藏统计</h2><p>按当前47款确认记录计算</p></div></div>
+  <div class="section-title"><div><h2>收藏统计</h2><p id="statsCount">按当前确认记录计算</p></div></div>
   <div class="cols">
     <div class="panel"><h3>产地</h3><div id="originStats"></div></div>
     <div class="panel"><h3>浓郁度</h3><div id="strengthStats"></div></div>
@@ -95,6 +95,7 @@ dialog{width:min(760px,calc(100% - 24px));border:1px solid #684a32;border-radius
   <div class="panel timeline" id="timelineList"></div>
 </section>
 
+<section id="pipeTobacco"><div class="section-title"><div><h2>斗草入库记录</h2><p id="pipeSummary"></p></div></div><div class="panel timeline" id="pipeList"></div></section>
 <section id="italian">
   <div class="section-title"><div><h2>意大利 Toscano / Toscanello</h2><p>14盒最终采购清单</p></div></div>
   <div class="panel">
@@ -116,11 +117,12 @@ dialog{width:min(760px,calc(100% - 24px));border:1px solid #684a32;border-radius
   <div class="modal-body" id="modalBody"></div>
 </dialog>
 
-<script src="data.js?v=20261119-5orders"></script>
+<script src="data.js?v=20261206-10orders"></script>
 <script src="wishlist.js?v=20260921-10new"></script>
 <script>
 const D=window.LEO_CIGAR_DATA, cigars=D.cigars;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+$("#statsCount").textContent="按当前"+D.cigars.length+"款确认记录计算";
 $("#verified").textContent="资料核对："+D.meta.verifiedAt+" · "+D.meta.confirmedVarieties+"款确认收藏 · "+D.meta.notes;
 $("#summary").innerHTML=D.inventorySummary.map(x=>'<div class="stat"><div class="label">'+x.label+'</div><b>'+x.value+'</b><small>'+x.note+'</small></div>').join("");
 $("#profile").textContent=D.preferences.profile;
@@ -169,13 +171,16 @@ function countBy(fn){const m={};cigars.forEach(c=>{const vs=fn(c);(Array.isArray
 function bars(el,entries,maxItems=20){const max=Math.max(...entries.map(x=>x[1]),1);$(el).innerHTML=entries.slice(0,maxItems).map(([k,v])=>'<div class="bar-row"><span>'+k+'</span><div class="bar"><i style="width:'+(v/max*100)+'%"></i></div><b>'+v+'</b></div>').join("")}
 bars("#originStats",countBy(c=>c.origin));bars("#strengthStats",countBy(c=>c.strength));bars("#flavorStats",countBy(c=>c.flavors),12);
 
+const pipe=D.pipeTobaccoIntake||[];
+$("#pipeSummary").textContent="已确认历史入库 "+pipe.length+" 款 / "+pipe.reduce((n,x)=>n+x.weightOz,0)+" oz；不代表现存余量。";
+$("#pipeList").innerHTML=pipe.map(x=>'<div class="event"><time>'+x.registrationDate+'</time><div><b>'+x.brand+' · '+x.name+' · '+x.weightOz+' oz</b><span>订单日 '+x.purchaseDate+' · SP #'+x.orderNo+' · '+x.stock+' · 价格 '+x.price+'</span></div></div>').join("");
 $("#timelineList").innerHTML=D.timeline.map(e=>'<div class="event"><time>'+e.date+'</time><div><b>'+e.title+'</b><span>'+e.detail+'</span></div></div>').join("");
 $("#italyItems").innerHTML=D.italian.items.map(x=>'<div class="italy-item"><b>'+x.name+'</b><strong>'+x.qty+x.unit+'</strong></div>').join("");
 $("#rulesList").innerHTML=D.rules.map((r,i)=>'<div class="rule"><i>0'+(i+1)+'</i><span>'+r+'</span></div>').join("");
 
 function dayDiff(a,b){return Math.floor((new Date(b)-new Date(a))/86400000)}
 function addDays(d,n){const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)}
-function arrival(c){if(c.arrivalDate)return {date:c.arrivalDate,label:"实际记录"};if(c.purchaseDate)return {date:addDays(c.purchaseDate,20),label:"按+20天估算"};if(c.shipDate)return {date:addDays(c.shipDate,20),label:"按发货+20天估算"};return null}
+function arrival(c){if(c.arrivalDate)return {date:c.arrivalDate,label:c.arrivalBasis==="登记日"?"登记日（实际到货日待核）":"实际记录"};if(c.purchaseDate)return {date:addDays(c.purchaseDate,20),label:"按+20天估算"};if(c.shipDate)return {date:addDays(c.shipDate,20),label:"按发货+20天估算"};return null}
 function similar(c){return cigars.filter(x=>x.id!==c.id).map(x=>({x,score:x.flavors.filter(f=>c.flavors.includes(f)&&f!=="待核实").length})).filter(z=>z.score>0).sort((a,b)=>b.score-a.score).slice(0,6)}
 $("#cards").addEventListener("click",e=>{const card=e.target.closest("[data-id]");if(!card)return;openDetail(+card.dataset.id)});
 function openDetail(id){
@@ -192,6 +197,7 @@ function openDetail(id){
  '<div class="detail"><small>购买时间</small>'+(c.purchaseDate||"待补录")+'</div>'+
  '<div class="detail"><small>到货 / 养护</small>'+(a?(a.date+' · '+a.label+(age!==null?' · 已养护约 '+age+' 天':'')):"待补录")+'</div>'+
  '</div>'+
+ (c.latestBatch?'<div class="detail"><small>最近入库批次（养护以登记日计算）</small>'+c.latestBatch.map(x=>'<div>订单 '+x.orderNo+' · 下单 '+x.purchaseDate+' · 登记 '+x.registrationDate+' · '+x.cigarQty+' 支 · 已登记约 '+Math.max(0,dayDiff(x.registrationDate,new Date().toISOString().slice(0,10)))+' 天</div>').join("")+'</div>':'')+
  (c.note?'<div class="detail"><small>核对备注</small>'+c.note+'</div>':'')+
  '<h3>相似风味</h3><div class="similar">'+(sims.length?sims.map(z=>'<div class="sim"><b>'+z.x.brand+' · '+z.x.name+'</b><span>重合 '+z.score+' 个风味 · '+z.x.stock+'</span></div>').join(""):'<div class="sim">暂无足够风味数据</div>')+'</div>'+
  '<h3>评价 / 图片迁移状态</h3><p style="color:var(--muted);line-height:1.6">旧站已把47款纳入“全网评价”框架；GitHub 版先保留结构与数据边界。商品图已恢复；其中无法确认具体尺寸/包装的图片明确标记为“系列参考图”。完整三平台评价正文仍按可核实来源逐款迁移，不用无法核实的内容填空。</p>';
